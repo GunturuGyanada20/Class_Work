@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Grid Example</title>
+    <style>
+        body{
+            font-family: Arial;
+            background-color: #f4f6f9;
+        }
+        .container{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 100px 100px;
+            grid-template-areas: 
+            "CSE ECE IT"
+            "AI CYBER DATA";
+            grid-auto-columns: 150px;
+            grid-auto-rows: 100px;
+            grid-auto-flow: row;
+            justify-items: stretch;
+            align-items: stretch;
+            place-items: stretch;
+            justify-content: center;
+            align-content: center;
+            place-content: center;
+            gap: 20ps;
+            row-gap: 20px;
+            column-gap: 20px;
+            background-color: #263445;
+            padding: 20px;
+            min-height: 300px;
+        }
+        .box{
+            color: white;
+            padding: 30px;
+            text-align: center;
+            font-weight: bold;
+            border-radius: 8px;
+            display: grid;
+            place-items: center;
+        }
+        .box:nth-child(1){
+            background-color: blue;
+            grid-area: CSE;
+        }
+         .box:nth-child(2){
+            background-color: #059669;
+            grid-area: ECE;
+            grid-column: 2;
+            grid-row: 1;
+        }
+         .box:nth-child(3){
+            background-color :#d97706; 
+            grid-area: IT;
+        }
+       .box:nth-child(4){
+            background-color:#7c3aed;
+            grid-area:AI; 
+           
+            
+        }
+         .box:nth-child(5){
+            background-color:#db2777;
+            grid-area:CYBER;
+            justify-self: center;
+            align-self: center;
+            place-self: center;
+        }
+        .box:nth-child(6){
+            background-color:rgb(37, 180, 132);
+            grid-area: DATA;
+        
+        }
+    </style>
+</head>
+<body>
+    <h2>Course dashboard</h2>
+    <div class="container">
+        <div class="box">CSE</div>
+        <div class="box">ECE</div>
+        <div class="box">IT</div>
+        <div class="box">AI</div>
+        <div class="box">CYBER SECURITY</div>
+        <div class="box">DATA SCIENCE</div>
+    </div>
+</body>
+
+</html>

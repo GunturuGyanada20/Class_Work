@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font -family: Arial, sans-serif;
+            margin: 24px;
+            background-color: #f7f7f7;
+        }
+        h1,h2{
+            color: #24527a;
+        }
+        table{
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 500px;
+        }
+        th, td{
+            border: 1px solid #777;
+            padding: 8px;
+            text-align: left;
+        }
+        th{
+            background-color: #dceaf5;
+        
+        }
+        input, button{ 
+            margin: 6px 0;
+            padding: 8px;
+        }
+        iframe{
+            border: 1px solid #777;
+            margin-top: 10px;
+            background: white;
+        }
+    </style>
+</head>
+<body>
+    <h1> MY FIRST WEB PAGE</h1>
+    <H2> 1. A LIST</H2>
+    <ol>
+        <li> Apples</li>
+        <li> Bananas</li>
+        <li> Oranges</li>
+    </ol>
+    <H2> 2. A TABLE</H2>
+    <TABLE>
+        <TR>
+            <TH>Names</TH>
+            <th>favorite color</th>
+        </TR>
+        <tr>
+            <td>Gyanada</td>
+            <td>Grey</td>
+        </tr>
+        <tr>
+            <td>Aradhya</td>
+            <td>Blue</td>
+        </tr>
+    </TABLE>
+    <h2>3. An iframe</h2>
+    <p> An iframe displays another small html page inside this page</p>
+    <iframe
+        title = "small example page"
+        width = "300"
+        height = "100"
+        srcdoc = "<h2> Hello!</h2><p>this content is inside an iframe. <p>"></iframe>
+    </iframe>
+    <h2>4. A Form</h2>
+    <form>
+        <label for = "name"> your name:</label><br>
+        <input type = "text" id="name" name =   "name" placeholder = "Enter your name"><br>
+        
+        <label for = "email"> your email:</label><br>
+        <input type = "email" id="email" name =   "email" placeholder = "name@example.com"><br>
+
+        <button type = "submit"> send</button>
+    </form>
+</body>
+</html>
